@@ -37,24 +37,9 @@ The project uses Python and data analysis libraries to transform raw e-commerce 
 | Repeat Customer Percentage | 3.12% |
 | On-Time Delivery Percentage | 91.89% |
 
-## Key Insights
-1. Sales activity increased substantially throughout 2017, with November 2017 recording the highest monthly revenue.
-2. São Paulo accounted for the largest share of customers and product revenue.
-3. Repeat customers represented 3.12% of unique customers in the observed dataset period.
-4. Health & Beauty was the highest-revenue product category.
-5. Credit cards accounted for approximately 78.3% of total recorded payment value.
-6. March 2018 recorded a comparatively high late-delivery rate of 21.36%.
-
-## Business Recommendations
-- Develop customer engagement strategies to encourage repeat purchases.
-- Investigate delivery delays during months with higher late-delivery rates.
-- Monitor high-revenue product categories and products.
-- Evaluate seller performance using revenue, order volume, and item volume.
-- Improve customer acquisition and business reach across geographical regions.
-
 ## Repository Structure
 - `ecommerce_sales_customer_analysis.ipynb` — complete analysis notebook.
-- `Project_Report.pdf` — project documentation and findings.
+- `Olist_Ecommerce_Analysis_Project_Report.pdf` — project documentation and findings.
 - `outputs/` — selected processed analysis datasets.
 - `images/` — charts and visualizations.
 
@@ -65,6 +50,7 @@ The original dataset is publicly available through Kaggle. Refer to the original
 
 ## Conclusion
 This project demonstrates an end-to-end data analysis workflow, including data cleaning, integration, exploratory data analysis, KPI development, visualization, business interpretation, and recommendations.
+
 ## 📊 Project Visualizations
 
 This project includes six visualizations highlighting important business insights from the Olist Brazilian E-Commerce dataset.
@@ -104,6 +90,7 @@ Highlights the product categories generating the highest revenue.
 Shows the percentage of late deliveries across different months.
 
 ![Monthly Late Delivery Percentage](images/delivery-performance.png)
+
 ## 🔍 Key Business Insights
 
 1. **Sales Performance:** November 2017 recorded the highest monthly revenue, approximately R$1.01 million.
