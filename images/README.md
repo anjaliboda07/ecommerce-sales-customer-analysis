@@ -1,1 +1,1 @@
-Project visualization image
+Project visualization images
