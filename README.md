@@ -51,6 +51,7 @@ The original dataset is publicly available through Kaggle. Refer to the original
 ## Conclusion
 This project demonstrates an end-to-end data analysis workflow, including data cleaning, integration, exploratory data analysis, KPI development, visualization, business interpretation, and recommendations.
 
+
 ## 📊 Project Visualizations
 
 This project includes six visualizations highlighting important business insights from the Olist Brazilian E-Commerce dataset.
@@ -90,6 +91,7 @@ Highlights the product categories generating the highest revenue.
 Shows the percentage of late deliveries across different months.
 
 ![Monthly Late Delivery Percentage](images/delivery-performance.png)
+
 
 ## 🔍 Key Business Insights
 
