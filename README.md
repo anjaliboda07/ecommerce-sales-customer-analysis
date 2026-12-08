@@ -65,3 +65,22 @@ The original dataset is publicly available through Kaggle. Refer to the original
 
 ## Conclusion
 This project demonstrates an end-to-end data analysis workflow, including data cleaning, integration, exploratory data analysis, KPI development, visualization, business interpretation, and recommendations.
+## 📊 Project Visualizations
+
+### 1. Monthly Sales Revenue Trend
+![Monthly Sales Revenue](images/Monthly%20sales%20revenue%20trend.png)
+
+### 2. Customer Distribution by State
+![Customer Distribution](images/customer%20distribution%20by%20state.png)
+
+### 3. Monthly Order Volume
+![Monthly Order Volume](images/monthly_order_volume.png)
+
+### 4. Payment Method Distribution
+![Payment Method Distribution](images/payment_method_distribution.png)
+
+### 5. Top 15 Product Categories by Revenue
+![Top Product Categories](images/top_15_product_categories_by_revenue.png)
+
+### 6. Monthly Late Delivery Performance
+![Delivery Performance](images/delivery-performance.png)
