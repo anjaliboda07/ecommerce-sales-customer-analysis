@@ -104,3 +104,24 @@ Highlights the product categories generating the highest revenue.
 Shows the percentage of late deliveries across different months.
 
 ![Monthly Late Delivery Percentage](images/delivery-performance.png)
+## 🔍 Key Business Insights
+
+1. **Sales Performance:** November 2017 recorded the highest monthly revenue, approximately R$1.01 million.
+
+2. **Customer Behaviour:** Only 3.12% of customers made repeat purchases, indicating an opportunity to improve customer retention.
+
+3. **Geographical Distribution:** São Paulo (SP) contributed the highest revenue, approximately R$5.20 million.
+
+4. **Product Performance:** Health & Beauty generated the highest category revenue, approximately R$1.26 million.
+
+5. **Payment Behaviour:** Credit cards were the most commonly used payment method.
+
+6. **Delivery Performance:** Approximately 91.89% of delivered orders arrived on or before the estimated delivery date.
+
+## 💡 Business Recommendations
+
+- Develop customer loyalty programs to encourage repeat purchases.
+- Focus marketing efforts on high-revenue states.
+- Maintain inventory for high-performing product categories.
+- Investigate causes of late deliveries and improve logistics.
+- Evaluate payment preferences when designing checkout experiences.
