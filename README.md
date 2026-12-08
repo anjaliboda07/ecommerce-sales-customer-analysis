@@ -38,11 +38,12 @@ The project uses Python and data analysis libraries to transform raw e-commerce 
 | On-Time Delivery Percentage | 91.89% |
 
 ## Repository Structure
-- `ecommerce_sales_customer_analysis.ipynb` — complete analysis notebook.
-- `Olist_Ecommerce_Analysis_Project_Report.pdf` — project documentation and findings.
-- `outputs/` — selected processed analysis datasets.
-- `images/` — charts and visualizations.
 
+- [Jupyter Notebook](ecommerce_sales_customer_analysis.ipynb) — complete Python analysis.
+- [Project Report](Olist_Ecommerce_Analysis_Project_Report.pdf) — documentation and business findings.
+- [Processed Datasets](outputs/) — selected analysis CSV files.
+- [Visualizations](images/) — project charts.
+  
 ## Dataset
 Olist Brazilian E-Commerce Public Dataset.
 
